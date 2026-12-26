@@ -2,7 +2,7 @@ version: "3.8"
 
 services:
   app:
-    image: ghcr.io/gedasfx/thehunt:1
+    image: ghcr.io/gedasfx/discord-thehunt:master
     restart: unless-stopped
     environment:
       DISCORD_TOKEN: "TOKEN_GOES_HERE"
